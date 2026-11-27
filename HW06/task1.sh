@@ -16,5 +16,5 @@ nvcc task1.cu matmul.cu -Xcompiler -O3 -Xcompiler -Wall -Xptxas -O3 -std c++17 -
 
 for i in {5..14}; do
     n=$((2**i))
-    echo "$n $(./task1 $n 1024 | tail -n 1)"
+    echo "$n $(./task1 $n 32768 | tail -n 1)"
 done
