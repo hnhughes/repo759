@@ -14,4 +14,7 @@ module load nvidia/cuda/11.8.0 gcc/.11.3.0_cuda
 
 nvcc task1.cu matmul.cu -Xcompiler -O3 -Xcompiler -Wall -Xptxas -O3 -std c++17 -o task1
 
-./task1 1000 64
+for i in {5..14}; do
+    n=$((2**i))
+    echo "$n $(./task1 $n 1024 | tail -n 1)"
+done
