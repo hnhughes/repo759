@@ -16,5 +16,5 @@ nvcc task2.cu stencil.cu -Xcompiler -O3 -Xcompiler -Wall -Xptxas -O3 -std c++17 
 
 for i in {10..29}; do
     n=$((2**i))
-    echo "$n $(./task2 $n 128 1024 | tail -n 1)"
+    echo "$n $(./task2 $n 128 32768 | tail -n 1)"
 done
