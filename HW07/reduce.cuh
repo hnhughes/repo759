@@ -1,5 +1,3 @@
-// Author: Jason Zhou
-
 #ifndef REDUCE_CUH
 #define REDUCE_CUH
 
@@ -19,3 +17,5 @@ __global__ void reduce_kernel(float *g_idata, float *g_odata, unsigned int n);
 // end in a call to cudaDeviceSynchronize for timing purposes
 __host__ void reduce(float **input, float **output, unsigned int N,
                      unsigned int threads_per_block);
+
+#endif
